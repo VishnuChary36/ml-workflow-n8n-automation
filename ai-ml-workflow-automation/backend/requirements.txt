@@ -1,0 +1,48 @@
+# AI/ML Workflow Automation - Python Dependencies
+# Core API Framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.23.0
+python-multipart>=0.0.6
+
+# Data Processing & ML
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+
+# Optional ML Libraries (uncomment as needed)
+# xgboost>=1.7.0
+# lightgbm>=4.0.0
+
+# Model Explainability
+shap>=0.42.0
+# lime>=0.2.0  # Alternative to SHAP
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+pydantic-settings>=2.0.0
+
+# Background Job Processing
+celery>=5.3.0
+redis>=4.5.0
+
+# Storage Backends
+boto3>=1.28.0  # For S3
+# azure-storage-blob>=12.0.0  # For Azure (uncomment if needed)
+
+# File Handling
+chardet>=5.0.0  # Encoding detection
+python-magic>=0.4.27  # File type detection (optional)
+openpyxl>=3.1.0  # Excel file support
+
+# Monitoring & Logging
+# prometheus-client>=0.17.0  # Metrics (optional)
+
+# Development Tools
+httpx>=0.24.0  # For testing
+pytest>=7.4.0
+pytest-asyncio>=0.21.0
+
+# Type Checking (dev only)
+# mypy>=1.5.0
+# types-redis>=4.5.0
